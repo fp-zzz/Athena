@@ -25,6 +25,7 @@ This repo is where I write down how I'm building her and issues that I faced alo
 
 Newest first.
 
+- **December 4, 2026:** [Texting Athena on Signal](log/2026-12-04-texting-athena-on-signal.md). How a 145-line script grew into something that handles chats, photos, voice memos and PDFs.
 - **December 3, 2026:** [From Friday to Athena](log/2026-12-03-from-friday-to-athena.md). The plan I started with, and what I ended up building.
 
 ## What she's built with
