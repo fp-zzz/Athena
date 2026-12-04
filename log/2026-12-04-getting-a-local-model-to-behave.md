@@ -39,7 +39,7 @@ Two problems came down to how much text the model was getting.
 - **Keeping the start of each message the same.** Ollama can skip re-reading text that hasn't changed, but only from the top down. One small change near the top makes it read everything again. The relay logs when that happens, so I can find what's causing it.
 - **Testing the graphics card settings.** I wrote a script that times the model with two different memory settings and keeps the faster one.
 
-## What to watch out for
+## Things to watch out for
 
 - If I ask for the same thing again within about 10 minutes, she may answer from the first result instead of checking again.
 - If I need a tool that isn't on the short list, she doesn't know it exists. I have a switch that sends all of them again.
