@@ -1,6 +1,13 @@
 # Athena
 
-Athena is my personal AI assistant. She runs on a server I own, with AI models that run on that server's graphics card, so no cloud AI service is involved. I text her on Signal, and she can read my email and calendar and help me plan my day.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
+    <img alt="Athena logo" src="assets/light_mode.svg">
+  </picture>
+</p>
+
+Athena is my personal AI assistant. She runs on a server I own, with AI models that run on that server's graphics card, so no cloud AI service is involved. I text her on Signal, and she can read my E2EE email and calendar securely and locally. 
 
 This repo is where I write down how I'm building her and issues that I faced along the way.
 
