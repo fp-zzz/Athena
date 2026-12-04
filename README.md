@@ -1,2 +1,2 @@
-# ARGUS
-ARGUS AI assistant.
+# Athena
+Athena AI assistant.
